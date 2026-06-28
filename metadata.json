@@ -1,0 +1,6 @@
+{
+  "name": "Arc Earn",
+  "description": "A stablecoin-native bounty marketplace for internet work on Arc testnet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
